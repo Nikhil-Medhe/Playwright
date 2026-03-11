@@ -1,5 +1,4 @@
 import { Page, expect } from '@playwright/test';
-// Cart Page
 export class CartPage {
   constructor(private readonly page: Page) {}
 
